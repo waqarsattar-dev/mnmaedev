@@ -1,0 +1,9 @@
+/**
+ * Custom Site Theme — minimal foundation beyond theme.json.
+ * Avoid runtime CSS compilation on production (WP Engine–compatible).
+ */
+
+body {
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,41 @@
+# WordPress core (optional — uncomment if you track only wp-content + config samples)
+# /wp-admin/
+# /wp-includes/
+# /wp-*.php
+# /xmlrpc.php
+# /readme.html
+# /license.txt
+
+# Vendor / OS
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/node_modules/
+
+# Uploads & cache (large / generated)
+/wp-content/cache/
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/backup*/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# Local tooling
+*.sql
+*.sqlite
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Composer (if added later)
+/vendor/
+
+# Keep custom theme and plugin tracked explicitly when using broad ignores
